@@ -50,7 +50,7 @@ PALETTE = [
 ]
 
 # 3. Plot bump chart
-fig, ax = plt.subplots(figsize=(14, max(24, TOP_N * 0.85)), dpi=150)
+fig, ax = plt.subplots(figsize=(14, max(24, TOP_N * 0.45)), dpi=150)
 x_years = [0, 1, 2]
 year_labels = ["2027 (Base)", "2037 (+10 yr)", "2047 (+20 yr)"]
 
