@@ -7,7 +7,7 @@ CSV_PATH = "imf_2027_gdp_ppp_per_capita.csv"
 TOP_N = 127                 # Number of top ranks displayed on the y-axis
 MAX_CAGR_CAP = None        # Optional: set e.g. 8.0 (%) to cap extreme 20-yr extrapolations
 CUSTOM_COUNTRIES = None    # Optional: pass a list like ["United States", "China", "India", ...]
-OUTPUT_FILE = "gdp_ppp_bump_chart_2027_2047.png"
+OUTPUT_FILE = "assets/gdp_ppp_bump_chart_2027_2047.png"
 
 # 1. Load data and project 2037 (+10 yr) and 2047 (+20 yr)
 df = pd.read_csv(CSV_PATH)
