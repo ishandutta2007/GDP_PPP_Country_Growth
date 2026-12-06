@@ -95,8 +95,8 @@ ax.set_xlim(-0.55, 2.85)
 ax.set_ylim(TOP_N + 0.8, 0.3)  # Inverted: Rank #1 at top; clips entrants smoothly from bottom
 ax.set_xticks(x_years)
 ax.set_xticklabels(year_labels, fontsize=8, fontweight="bold")
-ax.set_yticks(range(1, TOP_N + 1))
-ax.set_ylabel("Global Rank (GDP PPP per Capita)", fontsize=10, fontweight="bold")
+# ax.set_yticks(range(1, TOP_N + 1))
+ax.set_ylabel("Global Rank (GDP PPP per Capita)", fontsize=10, fontweight="bold", labelpad=70)
 
 cap_note = f" | CAGR capped at {MAX_CAGR_CAP}%" if MAX_CAGR_CAP else ""
 ax.set_title(
