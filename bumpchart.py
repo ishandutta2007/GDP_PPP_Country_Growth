@@ -75,7 +75,7 @@ for idx, row in sub.iterrows():
     if row["Rank_2027"] <= TOP_N:
         ax.text(
             -0.04, row["Rank_2027"], f"#{row['Rank_2027']}  {row['Country']}",
-            ha="right", va="center", fontsize=5,
+            ha="right", va="center", fontsize=8,
             fontweight="bold" if in_2047_top else "normal",
             color=color if in_2047_top else "#666666"
         )
@@ -87,14 +87,14 @@ for idx, row in sub.iterrows():
         ax.text(
             2.04, row["Rank_2047"],
             f"#{row['Rank_2047']}  {row['Country']} ({arrow}, {row['Avg_Growth_3Yr_CAGR_Pct']:.1f}%)",
-            ha="left", va="center", fontsize=5, fontweight="bold", color=color
+            ha="left", va="center", fontsize=8, fontweight="bold", color=color
         )
 
 # 4. Formatting
 ax.set_xlim(-0.55, 2.85)
 ax.set_ylim(TOP_N + 0.8, 0.3)  # Inverted: Rank #1 at top; clips entrants smoothly from bottom
 ax.set_xticks(x_years)
-ax.set_xticklabels(year_labels, fontsize=5, fontweight="bold")
+ax.set_xticklabels(year_labels, fontsize=8, fontweight="bold")
 ax.set_yticks(range(1, TOP_N + 1))
 ax.set_ylabel("Global Rank (GDP PPP per Capita)", fontsize=10, fontweight="bold")
 
