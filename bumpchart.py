@@ -65,11 +65,11 @@ for idx, row in sub.iterrows():
 
     xs, ys = smooth_curve(x_years, ranks)
     ax.plot(xs, ys, color=color, linewidth=lw, alpha=alpha, zorder=zorder)
-    # ax.scatter(
-    #     x_years, ranks, color=color,
-    #     s=60 if in_2047_top else 28,
-    #     edgecolors="white", linewidth=1.2, zorder=zorder + 1
-    # )
+    ax.scatter(
+        x_years, ranks, color=color,
+        s=60 if in_2047_top else 28,
+        edgecolors="white", linewidth=1.2, zorder=zorder + 1
+    )
 
     # Left label (2027)
     if row["Rank_2027"] <= TOP_N:
